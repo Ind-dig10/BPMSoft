@@ -1,0 +1,332 @@
+{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ProcessSchemaManager",
+      "UId": "aa5850e9-6fa3-489c-8c76-5a621ccf2ca4",
+      "A2": "UsrProcess_2db38c3",
+      "A5": "8c717760-3d3b-4ecc-bef8-7f0123d15f9f",
+      "B1": [],
+      "B2": [],
+      "B3": [],
+      "B6": "6369d990-eee9-33d2-a042-94d64a10ac96",
+      "B8": "1.6.0.190",
+      "FJ1": [
+        {
+          "BL1": "BPMSoft.Core.Process.ProcessSchemaParameter",
+          "UId": "dee6c5e9-83f8-4c1b-9e03-5e3551e3cd8e",
+          "A2": "CurrentDate",
+          "A3": "aa5850e9-6fa3-489c-8c76-5a621ccf2ca4",
+          "A4": "aa5850e9-6fa3-489c-8c76-5a621ccf2ca4",
+          "L1": "d21e9ef4-c064-4012-b286-fa1a8171da44",
+          "L8": {
+            "GS1": 3,
+            "GS2": "[#SysVariable.CurrentDate#]",
+            "GS5": "aa5850e9-6fa3-489c-8c76-5a621ccf2ca4"
+          }
+        }
+      ],
+      "IJ1": true,
+      "BK8": "bb4d6607-026b-4b27-b640-8f5c77c1e89d",
+      "IJ10": true,
+      "BK15": [
+        {
+          "BL1": "BPMSoft.Core.Process.ProcessSchemaMapping",
+          "UId": "d92515bf-4d84-4498-bce0-79c036b6f6d9",
+          "A2": "ChangeDataUserTask1",
+          "A3": "aa5850e9-6fa3-489c-8c76-5a621ccf2ca4",
+          "A4": "aa5850e9-6fa3-489c-8c76-5a621ccf2ca4",
+          "GT2": "[Element:{3d2a1b00-a69f-432a-8cf2-3c68c1eb6290}].[Parameter:{8f3599c3-bda4-4505-9f25-391e94c61c23}]",
+          "GT3": "8f3599c3-bda4-4505-9f25-391e94c61c23",
+          "GT5": "bd2cf1ae-bbc6-4d91-8d6e-c6b40f057e95",
+          "GT4": "d3021ca7-7450-4678-a117-060171eb2976",
+          "GT1": {
+            "GS1": 1,
+            "GS2": "c449d832-a4cc-4b01-b9d5-8a12c42a9f89"
+          }
+        },
+        {
+          "BL1": "BPMSoft.Core.Process.ProcessSchemaMapping",
+          "UId": "4d8bc6ad-071e-414e-98ab-e798626852d4",
+          "A2": "ChangeDataUserTask1",
+          "A3": "aa5850e9-6fa3-489c-8c76-5a621ccf2ca4",
+          "A4": "aa5850e9-6fa3-489c-8c76-5a621ccf2ca4",
+          "GT2": "[Element:{3d2a1b00-a69f-432a-8cf2-3c68c1eb6290}].[Parameter:{93ba04de-64e7-47d0-8af9-ebbfc877223e}]",
+          "GT3": "93ba04de-64e7-47d0-8af9-ebbfc877223e",
+          "GT5": "d6c84ba1-b6ca-4952-b517-880f22e21fdc",
+          "GT4": "d3021ca7-7450-4678-a117-060171eb2976",
+          "GT1": {
+            "GS1": 3,
+            "GS2": "true",
+            "GS5": "d3021ca7-7450-4678-a117-060171eb2976"
+          }
+        },
+        {
+          "BL1": "BPMSoft.Core.Process.ProcessSchemaMapping",
+          "UId": "681f9a6c-a222-4ffe-8546-970de6571521",
+          "A2": "ChangeDataUserTask1",
+          "A3": "aa5850e9-6fa3-489c-8c76-5a621ccf2ca4",
+          "A4": "aa5850e9-6fa3-489c-8c76-5a621ccf2ca4",
+          "GT2": "[Element:{3d2a1b00-a69f-432a-8cf2-3c68c1eb6290}].[Parameter:{0ccee56c-1692-4b93-be7b-9a32d3530a81}]",
+          "GT3": "0ccee56c-1692-4b93-be7b-9a32d3530a81",
+          "GT5": "03166c4b-2e15-4768-a343-750c16b69691",
+          "GT4": "d3021ca7-7450-4678-a117-060171eb2976",
+          "GT1": {
+            "GS1": 1,
+            "GS2": "{\"className\":\"BPMSoft.FilterGroup\",\"serializedFilterEditData\":\"{\\\"className\\\":\\\"BPMSoft.FilterGroup\\\",\\\"items\\\":{\\\"a33a59ef-b420-4df6-b782-bc991185965c\\\":{\\\"className\\\":\\\"BPMSoft.InFilter\\\",\\\"filterType\\\":4,\\\"comparisonType\\\":3,\\\"isEnabled\\\":true,\\\"trimDateTimeParameterToDate\\\":false,\\\"leftExpression\\\":{\\\"className\\\":\\\"BPMSoft.ColumnExpression\\\",\\\"expressionType\\\":0,\\\"columnPath\\\":\\\"Status\\\"},\\\"isAggregative\\\":false,\\\"key\\\":\\\"a33a59ef-b420-4df6-b782-bc991185965c\\\",\\\"dataValueType\\\":10,\\\"leftExpressionCaption\\\":\\\"Состояние\\\",\\\"referenceSchemaName\\\":\\\"ActivityStatus\\\",\\\"rightExpressions\\\":[{\\\"className\\\":\\\"BPMSoft.ParameterExpression\\\",\\\"expressionType\\\":2,\\\"parameter\\\":{\\\"className\\\":\\\"BPMSoft.Parameter\\\",\\\"dataValueType\\\":10,\\\"value\\\":{\\\"Name\\\":\\\"Не начата\\\",\\\"Id\\\":\\\"384d4b84-58e6-df11-971b-001d60e938c6\\\",\\\"value\\\":\\\"384d4b84-58e6-df11-971b-001d60e938c6\\\",\\\"displayValue\\\":\\\"Не начата\\\"}}}]},\\\"1b0f0775-e1e3-4abd-aabf-8a8b2c5f56e1\\\":{\\\"className\\\":\\\"BPMSoft.CompareFilter\\\",\\\"filterType\\\":1,\\\"comparisonType\\\":3,\\\"isEnabled\\\":true,\\\"trimDateTimeParameterToDate\\\":false,\\\"leftExpression\\\":{\\\"className\\\":\\\"BPMSoft.ColumnExpression\\\",\\\"expressionType\\\":0,\\\"columnPath\\\":\\\"DueDate\\\"},\\\"isAggregative\\\":false,\\\"key\\\":\\\"1b0f0775-e1e3-4abd-aabf-8a8b2c5f56e1\\\",\\\"dataValueType\\\":7,\\\"leftExpressionCaption\\\":\\\"Завершение\\\",\\\"rightExpression\\\":{\\\"className\\\":\\\"BPMSoft.ParameterExpression\\\",\\\"expressionType\\\":2,\\\"parameter\\\":{\\\"className\\\":\\\"BPMSoft.Parameter\\\",\\\"dataValueType\\\":26,\\\"value\\\":{\\\"value\\\":\\\"[IsOwnerSchema:false].[IsSchema:false].[Parameter:{dee6c5e9-83f8-4c1b-9e03-5e3551e3cd8e}]\\\",\\\"displayValue\\\":\\\"Текущая дата\\\"}}}}},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"Activity\\\",\\\"key\\\":\\\"\\\"}\",\"dataSourceFilters\":\"{\\\"items\\\":{\\\"a33a59ef-b420-4df6-b782-bc991185965c\\\":{\\\"filterType\\\":4,\\\"comparisonType\\\":3,\\\"isEnabled\\\":true,\\\"trimDateTimeParameterToDate\\\":false,\\\"leftExpression\\\":{\\\"expressionType\\\":0,\\\"columnPath\\\":\\\"Status\\\"},\\\"rightExpressions\\\":[{\\\"expressionType\\\":2,\\\"parameter\\\":{\\\"dataValueType\\\":10,\\\"value\\\":\\\"384d4b84-58e6-df11-971b-001d60e938c6\\\"}}]},\\\"1b0f0775-e1e3-4abd-aabf-8a8b2c5f56e1\\\":{\\\"filterType\\\":1,\\\"comparisonType\\\":3,\\\"isEnabled\\\":true,\\\"trimDateTimeParameterToDate\\\":false,\\\"leftExpression\\\":{\\\"expressionType\\\":0,\\\"columnPath\\\":\\\"DueDate\\\"},\\\"rightExpression\\\":{\\\"expressionType\\\":2,\\\"parameter\\\":{\\\"dataValueType\\\":26,\\\"value\\\":{\\\"value\\\":\\\"[IsOwnerSchema:false].[IsSchema:false].[Parameter:{dee6c5e9-83f8-4c1b-9e03-5e3551e3cd8e}]\\\"}}}}},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"Activity\\\"}\"}",
+            "GS5": "aa5850e9-6fa3-489c-8c76-5a621ccf2ca4"
+          }
+        },
+        {
+          "BL1": "BPMSoft.Core.Process.ProcessSchemaMapping",
+          "UId": "db148622-cbcd-4ec8-8f33-778e8a970b73",
+          "A2": "ChangeDataUserTask1",
+          "A3": "aa5850e9-6fa3-489c-8c76-5a621ccf2ca4",
+          "A4": "aa5850e9-6fa3-489c-8c76-5a621ccf2ca4",
+          "GT2": "[Element:{3d2a1b00-a69f-432a-8cf2-3c68c1eb6290}].[Parameter:{9b833acf-b896-4656-acd8-709f4d10b24a}]",
+          "GT3": "9b833acf-b896-4656-acd8-709f4d10b24a",
+          "GT5": "effa11ce-90c7-4efe-8a02-be7a659d27e9",
+          "GT4": "d3021ca7-7450-4678-a117-060171eb2976",
+          "GT1": {
+            "GS1": 1,
+            "GS2": "{\"$type\":\"BPMSoft.Core.Process.LocalizableParameterValuesList, BPMSoft.Core\",\"$values\":[{\"ItemUId\":\"19a3aa46-e6be-4096-bff9-dfa0621a5971\",\"columnMetaPath\":{\"value\":\"c8d84f9c-b48b-479b-9ac6-4412f3436ca2\"},\"schemaUId\":{\"value\":\"c449d832-a4cc-4b01-b9d5-8a12c42a9f89\"},\"value\":{\"value\":\"[#Lookup.805aace4-8604-40e7-a9eb-0f54174593c0.201cfba8-58e6-df11-971b-001d60e938c6#]\"},\"displayValue\":{\"value\":\"[#Справочник.Состояние активности.Отменена.201cfba8-58e6-df11-971b-001d60e938c6#]\"},\"parameterValue\":{\"value\":\"{\\\"$type\\\":\\\"BPMSoft.Core.Process.ProcessSchemaParameterValue, BPMSoft.Core\\\",\\\"Source\\\":3,\\\"DisplayValue\\\":\\\"\\\",\\\"Value\\\":\\\"\\\",\\\"MetaPath\\\":null,\\\"MetaDataValue\\\":null,\\\"ModifiedInSchemaUId\\\":\\\"00000000-0000-0000-0000-000000000000\\\",\\\"SchemaUId\\\":\\\"00000000-0000-0000-0000-000000000000\\\",\\\"SchemaManagerName\\\":\\\"\\\",\\\"DataValueTypeUId\\\":\\\"b295071f-7ea9-4e62-8d1a-919bf3732ff2\\\",\\\"ReferenceSchemaUId\\\":\\\"805aace4-8604-40e7-a9eb-0f54174593c0\\\",\\\"ResourceItemName\\\":null}\"}}]}",
+            "GS5": "aa5850e9-6fa3-489c-8c76-5a621ccf2ca4"
+          }
+        },
+        {
+          "BL1": "BPMSoft.Core.Process.ProcessSchemaMapping",
+          "UId": "21e662a9-edeb-477c-b6dc-07a79075c32d",
+          "A2": "ChangeDataUserTask1",
+          "A3": "aa5850e9-6fa3-489c-8c76-5a621ccf2ca4",
+          "A4": "aa5850e9-6fa3-489c-8c76-5a621ccf2ca4",
+          "GT2": "[Element:{3d2a1b00-a69f-432a-8cf2-3c68c1eb6290}].[Parameter:{672cf8c8-f3d5-471a-93c7-bbc1d8d6b28c}]",
+          "GT3": "672cf8c8-f3d5-471a-93c7-bbc1d8d6b28c",
+          "GT5": "b9bc395c-1f13-d564-1257-2505f236ab7b",
+          "GT4": "d3021ca7-7450-4678-a117-060171eb2976",
+          "GT1": {
+            "GS1": 3,
+            "GS2": "true",
+            "GS5": "d3021ca7-7450-4678-a117-060171eb2976",
+            "GS8": "false"
+          }
+        }
+      ],
+      "BK37": {
+        "BL1": "BPMSoft.Core.Process.ProcessSchemaParameter",
+        "UId": "cdd58be7-2dba-4a5e-869b-1ad5d6d7513a",
+        "A2": "NotificationCaption",
+        "A3": "aa5850e9-6fa3-489c-8c76-5a621ccf2ca4",
+        "A4": "aa5850e9-6fa3-489c-8c76-5a621ccf2ca4",
+        "L1": "8b3f29bb-ea14-4ce5-a5c5-293a929b6ba2",
+        "L8": {
+          "GS1": 3,
+          "GS2": "[#[PropertyValue:Caption]#]"
+        }
+      },
+      "BK1": "FFFFFFFF",
+      "BK2": "FFBBBBBB",
+      "BK3": [
+        {
+          "BL1": "BPMSoft.Core.Process.ProcessSchemaLaneSet",
+          "UId": "c6b3a2be-2ae3-4c13-8540-44e29cc9d177",
+          "A2": "LaneSet1",
+          "A3": "aa5850e9-6fa3-489c-8c76-5a621ccf2ca4",
+          "A4": "aa5850e9-6fa3-489c-8c76-5a621ccf2ca4",
+          "A5": "6369d990-eee9-33d2-a042-94d64a10ac96",
+          "BL7": "11a47caf-a0d5-41fa-a274-a0b11f77447a",
+          "BL8": "aa5850e9-6fa3-489c-8c76-5a621ccf2ca4",
+          "BM1": 0,
+          "BM4": [
+            {
+              "BL1": "BPMSoft.Core.Process.ProcessSchemaLane",
+              "UId": "6ddf87ab-28c1-492e-ba9b-e4bc6cc26761",
+              "A2": "Lane1",
+              "A3": "aa5850e9-6fa3-489c-8c76-5a621ccf2ca4",
+              "A4": "aa5850e9-6fa3-489c-8c76-5a621ccf2ca4",
+              "A5": "6369d990-eee9-33d2-a042-94d64a10ac96",
+              "IL2": "c6b3a2be-2ae3-4c13-8540-44e29cc9d177",
+              "BL7": "abcd74b9-5912-414b-82ac-f1aa4dcd554e",
+              "BL8": "aa5850e9-6fa3-489c-8c76-5a621ccf2ca4",
+              "CD1": [],
+              "CD2": [],
+              "CD4": "c6b3a2be-2ae3-4c13-8540-44e29cc9d177",
+              "CD7": []
+            }
+          ]
+        }
+      ],
+      "BK5": [],
+      "BK4": [
+        {
+          "BL1": "BPMSoft.Core.Process.ProcessSchemaTerminateEvent",
+          "UId": "60551198-9c30-4c72-ae8e-1434bf7959de",
+          "A2": "TerminateEvent1",
+          "A3": "aa5850e9-6fa3-489c-8c76-5a621ccf2ca4",
+          "A4": "aa5850e9-6fa3-489c-8c76-5a621ccf2ca4",
+          "A5": "6369d990-eee9-33d2-a042-94d64a10ac96",
+          "IL2": "6ddf87ab-28c1-492e-ba9b-e4bc6cc26761",
+          "BL3": "392;184",
+          "BL7": "1bd93619-0574-454e-bb4e-cf53b9eb9470",
+          "BL8": "aa5850e9-6fa3-489c-8c76-5a621ccf2ca4",
+          "BN2": "31;31",
+          "BO3": true,
+          "FC1": []
+        },
+        {
+          "BL1": "BPMSoft.Core.Process.ProcessSchemaStartTimerEvent",
+          "UId": "afe34c2e-7a4c-4e88-aec5-434b7a6c9892",
+          "A2": "StartTimerEvent1",
+          "A3": "aa5850e9-6fa3-489c-8c76-5a621ccf2ca4",
+          "A4": "aa5850e9-6fa3-489c-8c76-5a621ccf2ca4",
+          "A5": "6369d990-eee9-33d2-a042-94d64a10ac96",
+          "IL2": "6ddf87ab-28c1-492e-ba9b-e4bc6cc26761",
+          "BL3": "50;184",
+          "BL7": "c735ed92-e545-4699-b3c6-f8f57dd8c529",
+          "BL8": "aa5850e9-6fa3-489c-8c76-5a621ccf2ca4",
+          "BN2": "31;31",
+          "BO3": true,
+          "FC1": [],
+          "ED1": false,
+          "PS1": "0 0 1 * * ? *",
+          "PS3": 2,
+          "PS4": "null",
+          "PS5": "null",
+          "PS6": "UTC"
+        },
+        {
+          "BL1": "BPMSoft.Core.Process.ProcessSchemaUserTask",
+          "UId": "3d2a1b00-a69f-432a-8cf2-3c68c1eb6290",
+          "A2": "ChangeDataUserTask1",
+          "A3": "aa5850e9-6fa3-489c-8c76-5a621ccf2ca4",
+          "A4": "aa5850e9-6fa3-489c-8c76-5a621ccf2ca4",
+          "A5": "6369d990-eee9-33d2-a042-94d64a10ac96",
+          "IL2": "6ddf87ab-28c1-492e-ba9b-e4bc6cc26761",
+          "BL3": "196;172",
+          "BL7": "d3021ca7-7450-4678-a117-060171eb2976",
+          "BL8": "aa5850e9-6fa3-489c-8c76-5a621ccf2ca4",
+          "BN2": "69;55",
+          "BO3": true,
+          "BP2": [
+            {
+              "BL1": "BPMSoft.Core.Process.ProcessSchemaParameter",
+              "UId": "8f3599c3-bda4-4505-9f25-391e94c61c23",
+              "A2": "EntitySchemaUId",
+              "A3": "d3021ca7-7450-4678-a117-060171eb2976",
+              "A4": "d3021ca7-7450-4678-a117-060171eb2976",
+              "A5": "66e9e705-64b4-4dda-925e-d1e05a389eb6",
+              "IL2": "3d2a1b00-a69f-432a-8cf2-3c68c1eb6290",
+              "L1": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+              "L8": {
+                "GS1": 1,
+                "GS2": "c449d832-a4cc-4b01-b9d5-8a12c42a9f89",
+                "GS5": "aa5850e9-6fa3-489c-8c76-5a621ccf2ca4"
+              }
+            },
+            {
+              "BL1": "BPMSoft.Core.Process.ProcessSchemaParameter",
+              "UId": "93ba04de-64e7-47d0-8af9-ebbfc877223e",
+              "A2": "IsMatchConditions",
+              "A3": "d3021ca7-7450-4678-a117-060171eb2976",
+              "A4": "d3021ca7-7450-4678-a117-060171eb2976",
+              "A5": "66e9e705-64b4-4dda-925e-d1e05a389eb6",
+              "IL2": "3d2a1b00-a69f-432a-8cf2-3c68c1eb6290",
+              "L1": "90b65bf8-0ffc-4141-8779-2420877af907",
+              "L8": {
+                "GS1": 3,
+                "GS2": "true",
+                "GS5": "d3021ca7-7450-4678-a117-060171eb2976"
+              }
+            },
+            {
+              "BL1": "BPMSoft.Core.Process.ProcessSchemaParameter",
+              "UId": "0ccee56c-1692-4b93-be7b-9a32d3530a81",
+              "A2": "DataSourceFilters",
+              "A3": "d3021ca7-7450-4678-a117-060171eb2976",
+              "A4": "d3021ca7-7450-4678-a117-060171eb2976",
+              "A5": "66e9e705-64b4-4dda-925e-d1e05a389eb6",
+              "IL2": "3d2a1b00-a69f-432a-8cf2-3c68c1eb6290",
+              "L1": "394e160f-c8e0-46fa-9c0d-75d97e9e9169",
+              "L8": {
+                "GS1": 1,
+                "GS2": "{\"className\":\"BPMSoft.FilterGroup\",\"serializedFilterEditData\":\"{\\\"className\\\":\\\"BPMSoft.FilterGroup\\\",\\\"items\\\":{\\\"a33a59ef-b420-4df6-b782-bc991185965c\\\":{\\\"className\\\":\\\"BPMSoft.InFilter\\\",\\\"filterType\\\":4,\\\"comparisonType\\\":3,\\\"isEnabled\\\":true,\\\"trimDateTimeParameterToDate\\\":false,\\\"leftExpression\\\":{\\\"className\\\":\\\"BPMSoft.ColumnExpression\\\",\\\"expressionType\\\":0,\\\"columnPath\\\":\\\"Status\\\"},\\\"isAggregative\\\":false,\\\"key\\\":\\\"a33a59ef-b420-4df6-b782-bc991185965c\\\",\\\"dataValueType\\\":10,\\\"leftExpressionCaption\\\":\\\"Состояние\\\",\\\"referenceSchemaName\\\":\\\"ActivityStatus\\\",\\\"rightExpressions\\\":[{\\\"className\\\":\\\"BPMSoft.ParameterExpression\\\",\\\"expressionType\\\":2,\\\"parameter\\\":{\\\"className\\\":\\\"BPMSoft.Parameter\\\",\\\"dataValueType\\\":10,\\\"value\\\":{\\\"Name\\\":\\\"Не начата\\\",\\\"Id\\\":\\\"384d4b84-58e6-df11-971b-001d60e938c6\\\",\\\"value\\\":\\\"384d4b84-58e6-df11-971b-001d60e938c6\\\",\\\"displayValue\\\":\\\"Не начата\\\"}}}]},\\\"1b0f0775-e1e3-4abd-aabf-8a8b2c5f56e1\\\":{\\\"className\\\":\\\"BPMSoft.CompareFilter\\\",\\\"filterType\\\":1,\\\"comparisonType\\\":3,\\\"isEnabled\\\":true,\\\"trimDateTimeParameterToDate\\\":false,\\\"leftExpression\\\":{\\\"className\\\":\\\"BPMSoft.ColumnExpression\\\",\\\"expressionType\\\":0,\\\"columnPath\\\":\\\"DueDate\\\"},\\\"isAggregative\\\":false,\\\"key\\\":\\\"1b0f0775-e1e3-4abd-aabf-8a8b2c5f56e1\\\",\\\"dataValueType\\\":7,\\\"leftExpressionCaption\\\":\\\"Завершение\\\",\\\"rightExpression\\\":{\\\"className\\\":\\\"BPMSoft.ParameterExpression\\\",\\\"expressionType\\\":2,\\\"parameter\\\":{\\\"className\\\":\\\"BPMSoft.Parameter\\\",\\\"dataValueType\\\":26,\\\"value\\\":{\\\"value\\\":\\\"[IsOwnerSchema:false].[IsSchema:false].[Parameter:{dee6c5e9-83f8-4c1b-9e03-5e3551e3cd8e}]\\\",\\\"displayValue\\\":\\\"Текущая дата\\\"}}}}},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"Activity\\\",\\\"key\\\":\\\"\\\"}\",\"dataSourceFilters\":\"{\\\"items\\\":{\\\"a33a59ef-b420-4df6-b782-bc991185965c\\\":{\\\"filterType\\\":4,\\\"comparisonType\\\":3,\\\"isEnabled\\\":true,\\\"trimDateTimeParameterToDate\\\":false,\\\"leftExpression\\\":{\\\"expressionType\\\":0,\\\"columnPath\\\":\\\"Status\\\"},\\\"rightExpressions\\\":[{\\\"expressionType\\\":2,\\\"parameter\\\":{\\\"dataValueType\\\":10,\\\"value\\\":\\\"384d4b84-58e6-df11-971b-001d60e938c6\\\"}}]},\\\"1b0f0775-e1e3-4abd-aabf-8a8b2c5f56e1\\\":{\\\"filterType\\\":1,\\\"comparisonType\\\":3,\\\"isEnabled\\\":true,\\\"trimDateTimeParameterToDate\\\":false,\\\"leftExpression\\\":{\\\"expressionType\\\":0,\\\"columnPath\\\":\\\"DueDate\\\"},\\\"rightExpression\\\":{\\\"expressionType\\\":2,\\\"parameter\\\":{\\\"dataValueType\\\":26,\\\"value\\\":{\\\"value\\\":\\\"[IsOwnerSchema:false].[IsSchema:false].[Parameter:{dee6c5e9-83f8-4c1b-9e03-5e3551e3cd8e}]\\\"}}}}},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"Activity\\\"}\"}",
+                "GS5": "aa5850e9-6fa3-489c-8c76-5a621ccf2ca4"
+              }
+            },
+            {
+              "BL1": "BPMSoft.Core.Process.ProcessSchemaParameter",
+              "UId": "9b833acf-b896-4656-acd8-709f4d10b24a",
+              "A2": "RecordColumnValues",
+              "A3": "d3021ca7-7450-4678-a117-060171eb2976",
+              "A4": "d3021ca7-7450-4678-a117-060171eb2976",
+              "A5": "66e9e705-64b4-4dda-925e-d1e05a389eb6",
+              "IL2": "3d2a1b00-a69f-432a-8cf2-3c68c1eb6290",
+              "L1": "b53eaa2a-4bb7-4a6b-9f4f-58ccab293e31",
+              "L8": {
+                "GS1": 1,
+                "GS2": "{\"$type\":\"BPMSoft.Core.Process.LocalizableParameterValuesList, BPMSoft.Core\",\"$values\":[{\"ItemUId\":\"19a3aa46-e6be-4096-bff9-dfa0621a5971\",\"columnMetaPath\":{\"value\":\"c8d84f9c-b48b-479b-9ac6-4412f3436ca2\"},\"schemaUId\":{\"value\":\"c449d832-a4cc-4b01-b9d5-8a12c42a9f89\"},\"value\":{\"value\":\"[#Lookup.805aace4-8604-40e7-a9eb-0f54174593c0.201cfba8-58e6-df11-971b-001d60e938c6#]\"},\"displayValue\":{\"value\":\"[#Справочник.Состояние активности.Отменена.201cfba8-58e6-df11-971b-001d60e938c6#]\"},\"parameterValue\":{\"value\":\"{\\\"$type\\\":\\\"BPMSoft.Core.Process.ProcessSchemaParameterValue, BPMSoft.Core\\\",\\\"Source\\\":3,\\\"DisplayValue\\\":\\\"\\\",\\\"Value\\\":\\\"\\\",\\\"MetaPath\\\":null,\\\"MetaDataValue\\\":null,\\\"ModifiedInSchemaUId\\\":\\\"00000000-0000-0000-0000-000000000000\\\",\\\"SchemaUId\\\":\\\"00000000-0000-0000-0000-000000000000\\\",\\\"SchemaManagerName\\\":\\\"\\\",\\\"DataValueTypeUId\\\":\\\"b295071f-7ea9-4e62-8d1a-919bf3732ff2\\\",\\\"ReferenceSchemaUId\\\":\\\"805aace4-8604-40e7-a9eb-0f54174593c0\\\",\\\"ResourceItemName\\\":null}\"}}]}",
+                "GS5": "aa5850e9-6fa3-489c-8c76-5a621ccf2ca4"
+              }
+            },
+            {
+              "BL1": "BPMSoft.Core.Process.ProcessSchemaParameter",
+              "UId": "672cf8c8-f3d5-471a-93c7-bbc1d8d6b28c",
+              "A2": "ConsiderTimeInFilter",
+              "A3": "d3021ca7-7450-4678-a117-060171eb2976",
+              "A4": "d3021ca7-7450-4678-a117-060171eb2976",
+              "IL2": "3d2a1b00-a69f-432a-8cf2-3c68c1eb6290",
+              "L1": "90b65bf8-0ffc-4141-8779-2420877af907",
+              "L8": {
+                "GS1": 3,
+                "GS2": "true",
+                "GS5": "d3021ca7-7450-4678-a117-060171eb2976",
+                "GS8": "false"
+              }
+            }
+          ],
+          "CL2": "FFFFFFFF",
+          "J6": "d3021ca7-7450-4678-a117-060171eb2976"
+        },
+        {
+          "BL1": "BPMSoft.Core.Process.ProcessSchemaSequenceFlow",
+          "UId": "3abdce3a-6647-409a-96c9-6cf84f195974",
+          "A2": "SequenceFlow1",
+          "A3": "aa5850e9-6fa3-489c-8c76-5a621ccf2ca4",
+          "A4": "aa5850e9-6fa3-489c-8c76-5a621ccf2ca4",
+          "A5": "6369d990-eee9-33d2-a042-94d64a10ac96",
+          "BL7": "0d8351f6-c2f4-4737-bdd9-6fbfe0837fec",
+          "BL8": "aa5850e9-6fa3-489c-8c76-5a621ccf2ca4",
+          "CI1": "afe34c2e-7a4c-4e88-aec5-434b7a6c9892",
+          "CI2": "3d2a1b00-a69f-432a-8cf2-3c68c1eb6290",
+          "CI3": "null",
+          "CI5": "FF939598",
+          "CI6": 1,
+          "CI11": "81;200",
+          "CI12": "196;200"
+        },
+        {
+          "BL1": "BPMSoft.Core.Process.ProcessSchemaSequenceFlow",
+          "UId": "c68b1636-d04b-4f16-ae8a-88d935431916",
+          "A2": "SequenceFlow2",
+          "A3": "aa5850e9-6fa3-489c-8c76-5a621ccf2ca4",
+          "A4": "aa5850e9-6fa3-489c-8c76-5a621ccf2ca4",
+          "A5": "6369d990-eee9-33d2-a042-94d64a10ac96",
+          "BL7": "0d8351f6-c2f4-4737-bdd9-6fbfe0837fec",
+          "BL8": "aa5850e9-6fa3-489c-8c76-5a621ccf2ca4",
+          "CI1": "3d2a1b00-a69f-432a-8cf2-3c68c1eb6290",
+          "CI2": "60551198-9c30-4c72-ae8e-1434bf7959de",
+          "CI3": "null",
+          "CI5": "FF939598",
+          "CI6": 1,
+          "CI11": "265;200",
+          "CI12": "392;200"
+        }
+      ],
+      "BK9": [],
+      "BK18": "Business Process",
+      "BK29": true,
+      "BK30": true,
+      "BK34": "ru-RU",
+      "Labels": [],
+      "BK24": []
+    }
+  }
+}

@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "aa5850e9-6fa3-489c-8c76-5a621ccf2ca4",
+    "Name": "UsrProcess_2db38c3",
+    "ModifiedOnUtc": "\/Date(1774782715000)\/",
+    "ManagerName": "ProcessSchemaManager",
+    "Caption": "Перевод активностейраз в день, в статус \"Отменено\"",
+    "DependsOn": []
+  }
+}

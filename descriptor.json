@@ -1,0 +1,16 @@
+﻿{
+  "Descriptor": {
+    "UId": "6369d990-eee9-33d2-a042-94d64a10ac96",
+    "Name": "TenAndrey",
+    "BPMSoftVersion": "1.6.0",
+    "ModifiedOnUtc": "\/Date(1774782477000)\/",
+    "Maintainer": "Customer",
+    "DependsOn": [
+      {
+        "UId": "3f299622-2079-4a62-ba18-6d32c1d0d6af",
+        "PackageVersion": "7.8.0",
+        "Name": "SalesEnterprise_Marketing_ServiceEnt"
+      }
+    ]
+  }
+}
